@@ -1,0 +1,59 @@
+body {
+    background-color: rgb(135, 4, 4);
+}
+h1 {
+    font-size: 50px;
+    font-style: fade;
+    color:-webkit-linear-gradient (rgb(186, 7, 7),lightcoral);
+    font-family: 'Times New Roman', Times, serif;
+    margin-bottom: -10px;
+    text-decoration: 2px solid lightgoldenrodyellow;
+    background: -webkit-linear-gradient(#f08f8f, #f5eded);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;;
+}
+h2 {
+    font-size: 30px;
+    color: rgb(221, 173, 173);
+    font-family:'Haettenschweiler, 'Arial Narrow Bold', sans-serif';
+    margin-bottom: 30px;
+}
+img {
+    width: 160px; 
+    height:150px;
+    padding: 0px;
+    margin-right: 100px;
+    border: 3px solid white;
+    margin-bottom: -30px;
+}
+p{
+    margin-bottom: 50px;
+    margin-top: 30px;
+    text-align: center;
+    font-size: 17px;
+    color: rgb(120, 9, 9);
+    font-family:'Geneva', Tahoma, sans-serif;
+    background: lightcoral;
+    width: 160px;
+    height: 25px;
+    border: 3px solid rgb(255, 255, 255);
+    margin-right: 50px;
+    margin-left: 50px;
+    font-weight: bolder;
+}
+.avamax:hover {border: 5px solid rgb(211, 107, 133);width: 200px; height: 200px;transition: smooth;align-self: center;}
+.joji:hover {border: 5px solid rgb(211, 107, 133);width: 200px; height: 200px;transition: smooth;}
+.rihanna:hover:hover {border: 5px solid rgb(211, 107, 133);width: 200px; height: 200px;transition: smooth;}
+.tvgirl:hover {border: 5px solid rgb(211, 107, 133);width: 200px; height: 200px;transition: smooth;}
+.arianagrande:hover {border: 5px solid rgb(186, 147, 157);width: 200px; height: 200px;transition: smooth;}
+.charlixcx:hover {border: 5px solid rgb(214, 189, 195);width: 200px; height: 200px;transition: smooth;}
+.cleanbandit:hover {border: 5px solid rgb(211, 107, 133);width: 200px; height: 200px;transition: smooth;}
+.cupofjoe:hover {border: 5px solid rgba(221, 173, 110, 0.982);width: 200px; height: 200px;transition: smooth;}
+.maroon5:hover {border: 5px solid rgb(253, 235, 240);width: 200px; height: 200px;transition: smooth;}
+.onedirection:hover {border: 5px solid rgba(221, 173, 110, 0.982);width: 200px; height: 200px;transition: smooth;}
+.rexorangecountry:hover {border: 5px solid rgb(204, 209, 227);width: 200px; height: 200px;transition: smooth;}
+.mxmtoon:hover {border: 5px solid rgb(236, 228, 193);width: 200px; height: 200px;transition: smooth;}
+.staceyryan:hover {border: 5px solid rgb(243, 212, 164);width: 200px; height: 200px;transition: smooth;}
+.sia:hover {border: 5px solid rgb(242, 231, 245);width: 200px; height: 200px;transition: smooth;}
+.sza:hover {border: 5px solid rgb(144, 162, 228);width: 200px; height: 200px;transition: smooth;}
+  
